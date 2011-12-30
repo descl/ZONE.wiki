@@ -1,0 +1,71 @@
+Voir le code source : source:ZeOntologyNewsExtractor/src@2
+
+J'ai réalisé une première version en Java permettant de récupérer un flux rss et de l'annoter avec la réponse. Dans cette première version je n'écris pas encore dans un fichier RDF mais j'affiche uniquement la réponse sur la sortie standard.
+
+Dans ce premier test j'utilise le flux http://www.tv5.org/TV5Site/rss/actualites.php?rub=1 qui fournit cependant des réponse un peut courtes pour avoir de bonnes annotations.
+
+
+Reponse fournie pour le flux rss de tv5 monde:
+<pre><code class="xml">
+Item description:
+	title : Crise: les Européens avancent vers la discipline budgétaire, sans le Royaume-Uni
+	description : Les Européens se sont mis d'accord vendredi pour renforcer nettement la discipline budgétaire de la zone euro face à la crise de la dette, mais ont échoué de peu à le faire avec l'appui de toute l'UE, pour cause de clash avec le Royaume-Uni qui se retrouve isolé. Evénement
+	link : http://www.tv5.org/TV5Site/info/afp_article.php?idrub=1&xml=newsmlmmd.33b8ba4edb091458322fcca7f66ad00f.01.xml
+	annotations : <Results><Entity type="URL" name="http://www.tv5.org/TV5Site/info/afp_article.php?idrub=1&amp;xml=newsmlmmd.33b8ba4edb091458322fcca7f66ad00f.01.xml" relevance="0.381"><appear>http://www.tv5.org/TV5Site/info/afp_article.php?idrub=1&amp;xml=newsmlmmd.33b8ba4edb091458322fcca7f66ad00f.01.xml</appear></Entity><Entity type="Country" name="Royaume-Uni" relevance="0.619"><appear>Royaume-Uni</appear></Entity></Results>
+
+Item description:
+	title : Présidentielle au RD Congo: Joseph Kabila vainqueur selon des résultats provisoires
+	description : Le président sortant de la République démocratique du Congo, Joseph Kabila, a été proclamé vendredi vainqueur de l'élection présidentielle à un tour du 28 novembre, a annoncé la Commission électorale nationale indépendante (Céni).
+	link : http://www.tv5.org/TV5Site/info/afp_article.php?idrub=1&xml=newsmlmmd.9b8e78eb17e3c02b90f413259e2ab89d.2f1.xml
+	annotations : <Results><Entity type="URL" name="http://www.tv5.org/TV5Site/info/afp_article.php?idrub=1&amp;xml=newsmlmmd.9b8e78eb17e3c02b90f413259e2ab89d.2f1.xml" relevance="0.629"><appear>http://www.tv5.org/TV5Site/info/afp_article.php?idrub=1&amp;xml=newsmlmmd.9b8e78eb17e3c02b90f413259e2ab89d.2f1.xml</appear></Entity><Entity type="Person" name="Joseph Kabila" relevance="0.686"><appear>Joseph Kabila</appear></Entity><Entity type="Country" name="Republic of the Congo" relevance="0.686"><appear>Congo</appear><appear>République démocratique du Congo</appear></Entity></Results>
+
+Item description:
+	title : Syrie: 14 morts, dont 4 enfants, dans la répression, l'armée encercle Homs
+	description : Les forces de sécurité syriennes ont tué vendredi 14 civils, dont quatre enfants, dans leurs opérations face aux manifestations contre le régime du président Bachar al-Assad, que l'opposition accuse de préparer "un massacre" à Homs (centre), un bastion de la contestation.
+	link : http://www.tv5.org/TV5Site/info/afp_article.php?idrub=1&xml=newsmlmmd.9b8e78eb17e3c02b90f413259e2ab89d.231.xml
+	annotations : <Results><Entity type="URL" name="http://www.tv5.org/TV5Site/info/afp_article.php?idrub=1&amp;xml=newsmlmmd.9b8e78eb17e3c02b90f413259e2ab89d.231.xml" relevance="0.619"><appear>http://www.tv5.org/TV5Site/info/afp_article.php?idrub=1&amp;xml=newsmlmmd.9b8e78eb17e3c02b90f413259e2ab89d.231.xml</appear></Entity><Entity type="Organization" name="Homs
+Les forces de sécurité syriennes" relevance="0.619"><appear>Homs
+Les forces de sécurité syriennes</appear></Entity><Entity type="City" name="Homs,Syria" relevance="0.667"><appear>Homs</appear></Entity><Entity type="Country" name="Syrie" relevance="0.619"><appear>Syrie</appear></Entity><Entity type="Person" name="Bachar al-Assad" relevance="0.619"><appear>Bachar al-Assad</appear></Entity></Results>
+
+Item description:
+	title : Liban/sud: attentat contre la Finul, cinq Casques bleus français blessés
+	description : Cinq Casques bleus français ont été blessés vendredi à Tyr, dans le sud du Liban, dans un attentat visant selon le président libanais Michel Sleimane à pousser la France à quitter le pays.
+	link : http://www.tv5.org/TV5Site/info/afp_article.php?idrub=1&xml=newsmlmmd.70d8f24cdf2070fa330779069e334f8f.271.xml
+	annotations : <Results><Entity type="Person" name="Michel Sleimane" relevance="0.612"><appear>Michel Sleimane</appear></Entity><Entity type="Country" name="Liban" relevance="0.653"><appear>Liban</appear></Entity><Entity type="Country" name="France" relevance="0.612"><appear>France</appear></Entity><Entity type="Region" name="le sud du Liban" relevance="0.612"><appear>le sud du Liban</appear></Entity><Entity type="URL" name="http://www.tv5.org/TV5Site/info/afp_article.php?idrub=1&amp;xml=newsmlmmd.70d8f24cdf2070fa330779069e334f8f.271.xml" relevance="0.612"><appear>http://www.tv5.org/TV5Site/info/afp_article.php?idrub=1&amp;xml=newsmlmmd.70d8f24cdf2070fa330779069e334f8f.271.xml</appear></Entity><Entity type="City" name="Tyr" relevance="0.612"><appear>Tyr</appear></Entity></Results>
+
+Item description:
+	title : Inde: au moins 89 morts dans le gigantesque incendie d'un hôpital de Calcutta
+	description : Au moins 89 Indiens ont péri vendredi dans le gigantesque incendie  qui s'est déclaré dans un hôpital de Calcutta au moment où les patients dormaient, ont annoncé les autorités, qui ont accusé certains membres du personnel d'avoir fui en abandonnant les malades.
+	link : http://www.tv5.org/TV5Site/info/afp_article.php?idrub=1&xml=newsmlmmd.70d8f24cdf2070fa330779069e334f8f.d1.xml
+	annotations : <Results><Entity type="URL" name="http://www.tv5.org/TV5Site/info/afp_article.php?idrub=1&amp;xml=newsmlmmd.70d8f24cdf2070fa330779069e334f8f.d1.xml" relevance="0.643"><appear>http://www.tv5.org/TV5Site/info/afp_article.php?idrub=1&amp;xml=newsmlmmd.70d8f24cdf2070fa330779069e334f8f.d1.xml</appear></Entity><Entity type="Country" name="Inde" relevance="0.643"><appear>Inde</appear></Entity><Entity type="City" name="Kolkata,West Bengal,India" relevance="0.714"><appear>Calcutta</appear></Entity></Results>
+
+Item description:
+	title : Climat: crispations à Durban sur l'avenir de la lutte contre le réchauffement
+	description : Une coalition de pays emmenée par l'Europe réclamait vendredi un nouveau cap dans la lutte contre le réchauffement mais les réserves de la Chine, de l'Inde et des Etats-Unis rendaient l'issue de la conférence de l'ONU sur le climat très incertaine.
+	link : http://www.tv5.org/TV5Site/info/afp_article.php?idrub=1&xml=newsmlmmd.6e994dff5dbb9ced7e98a5e7a19067b2.121.xml
+	annotations : <Results><Entity type="URL" name="http://www.tv5.org/TV5Site/info/afp_article.php?idrub=1&amp;xml=newsmlmmd.6e994dff5dbb9ced7e98a5e7a19067b2.121.xml" relevance="0.619"><appear>http://www.tv5.org/TV5Site/info/afp_article.php?idrub=1&amp;xml=newsmlmmd.6e994dff5dbb9ced7e98a5e7a19067b2.121.xml</appear></Entity><Entity type="Country" name="États-Unis" relevance="0.619"><appear>Etats-Unis</appear></Entity><Entity type="Continent" name="Europe" relevance="0.619"><appear>Europe</appear></Entity><Entity type="City" name="Durban, KwaZulu-Natal" relevance="0.619"><appear>Durban</appear></Entity><Entity type="Country" name="Inde" relevance="0.619"><appear>Inde</appear></Entity><Entity type="Country" name="Chine" relevance="0.619"><appear>Chine</appear></Entity></Results>
+
+Item description:
+	title : DSK au Sofitel: Libération relance le débat sur l'action du gouvernement
+	description : Le quotidien Libération a relancé vendredi le débat sur le rôle de Paris dans l'affaire du Sofitel, affirmant que deux fonctionnaires français ont appelé le bureau du procureur de New York durant la garde à vue de DSK le 15 mai, ce que le gouvernement a réfuté.
+	link : http://www.tv5.org/TV5Site/info/afp_article.php?idrub=1&xml=newsmlmmd.33b8ba4edb091458322fcca7f66ad00f.231.xml
+	annotations : <Results><Entity type="URL" name="http://www.tv5.org/TV5Site/info/afp_article.php?idrub=1&amp;xml=newsmlmmd.33b8ba4edb091458322fcca7f66ad00f.231.xml" relevance="0.667"><appear>http://www.tv5.org/TV5Site/info/afp_article.php?idrub=1&amp;xml=newsmlmmd.33b8ba4edb091458322fcca7f66ad00f.231.xml</appear></Entity><Entity type="ProvinceOrState" name="New York,United States" relevance="0.667"><appear>New York</appear></Entity><Entity type="City" name="Paris,France" relevance="0.667"><appear>Paris</appear></Entity></Results>
+
+Item description:
+	title : La Croatie rejoint l'UE sous surveillance, la Serbie priée d'attendre
+	description : La Croatie a signé vendredi un traité qui lui permettra de devenir en juillet 2013 le 28e Etat de l'Union européenne, mais la Serbie va être priée d'attendre à la porte malgré l'arrestation de Ratko Mladic en raison des réticences de l'Allemagne à lui accorder le statut de "candidat".
+	link : http://www.tv5.org/TV5Site/info/afp_article.php?idrub=1&xml=newsmlmmd.70d8f24cdf2070fa330779069e334f8f.111.xml
+	annotations : <Results><Entity type="Country" name="Croatie" relevance="0.686"><appear>Croatie</appear></Entity><Entity type="Person" name="Ratko Mladic" relevance="0.629"><appear>Ratko Mladic</appear></Entity><Entity type="Country" name="Allemagne" relevance="0.629"><appear>Allemagne</appear></Entity><Entity type="URL" name="http://www.tv5.org/TV5Site/info/afp_article.php?idrub=1&amp;xml" relevance="0.629"><appear>http://www.tv5.org/TV5Site/info/afp_article.php?idrub=1&amp;xml</appear></Entity></Results>
+
+Item description:
+	title : XV de France: un socle de Mondialistes, Dusautoir capitaine
+	description : Le nouvel entraîneur du XV de France, Philippe Saint-André, a déclaré vendredi qu'il entendait s'appuyer pour le prochain Tournoi des six nations sur un socle de joueurs ayant participé à la dernière Coupe du monde et qu'il garderait Thierry Dusautoir comme capitaine.
+	link : http://www.tv5.org/TV5Site/info/afp_article.php?idrub=1&xml=newsmlmmd.76fb497895dd2f3b847741e65f9cb5ca.281.xml
+	annotations : <Results><Entity type="Person" name="Thierry Dusautoir" relevance="0.667"><appear>Dusautoir</appear><appear>Thierry Dusautoir</appear></Entity><Entity type="URL" name="http://www.tv5.org/TV5Site/info/afp_article.php?idrub=1&amp;xml=newsmlmmd.76fb497895dd2f3b847741e65f9cb5ca.281.xml" relevance="0.619"><appear>http://www.tv5.org/TV5Site/info/afp_article.php?idrub=1&amp;xml=newsmlmmd.76fb497895dd2f3b847741e65f9cb5ca.281.xml</appear></Entity><Entity type="Person" name="Philippe Saint-André" relevance="0.619"><appear>Philippe Saint-André</appear></Entity><Entity type="Country" name="France" relevance="0.667"><appear>France</appear></Entity></Results>
+
+Item description:
+	title : Au-delà des clichés, Linda, Rom, sans papiers et Meilleure apprentie de France
+	description : Elle est rom et sans papiers, vit dans un squat en banlieue parisienne. Mais le cliché s'arrête là. Linda Mihai, 21 ans, est aussi Meilleure apprentie de France. Elle raconte son histoire dans un français quasi-parfait.
+	link : http://www.tv5.org/TV5Site/info/afp_article.php?idrub=1&xml=newsmlmmd.9b8e78eb17e3c02b90f413259e2ab89d.01.xml
+	annotations : <Results><Entity type="Person" name="Linda Mihai" relevance="0.591"><appear>Linda</appear><appear>Linda Mihai</appear></Entity><Entity type="URL" name="http://www.tv5.org/TV5Site/info/afp_article.php?idrub=1&amp;xml=newsmlmmd.9b8e78eb17e3c02b90f413259e2ab89d.01.xml" relevance="0.214"><appear>http://www.tv5.org/TV5Site/info/afp_article.php?idrub=1&amp;xml=newsmlmmd.9b8e78eb17e3c02b90f413259e2ab89d.01.xml</appear></Entity><Entity type="City" name="Rom,France" relevance="0.417"><appear>Rom</appear></Entity><Entity type="Country" name="France" relevance="0.591"><appear>France</appear></Entity></Results>
+</code></pre>
