@@ -1,0 +1,50 @@
+h1. Sources d'informations
+
+* [[LesSources]] Les différentes sources pouvant être analysées
+
+h1. Avancement
+
+* 12 -> 14 décembre | [[Avancement14dec| Avancement sur l'annotation du flux RSS et premier prototype de transformation]]
+* 10 -> 12 décembre | [[OntologieGeographique| Recherche d'une ontologie Géographique ET des données]]
+* 9 décembre        | [[PremierJetExtracteur| Explications sur la première version de l'extracteur]]
+* 8 décembre        | [[Reunion2| Avancement sur le sujet et redéfinition du travail à faire]]
+* 7 décembre        | [[TransformationXMLtoRDF| Transformation XML vers RDF]]
+* Fin novembre      | [[Reunion1| Fin novembre: Compte rendu réunion 1]]
+
+
+h1. Articles 
+
+h2. A la recherche d'un flux d'information...
+
+* "projet de recherche indiquant avoir accès aux dépêches AFP":http://sites.google.com/site/projetedylex/
+* "dur dur de récupérer les dépêches AFP":http://kiloloan.blogspot.com/2009/06/google-affiche-l-afp.html
+* "chez Reuters on diffuse les lieux de manière plus ou moins standard":http://actualite.portail.free.fr/rss.xml
+* "houra, un site qui recense pleins de flux rss":http://fluxrss.fr/annuaire/reuters-france.html
+
+
+
+h2. Transformation XML->RDF
+
+* "Krextor - An Extensible Framework for Contributing Content Math to the Web of Data":http://www.springerlink.com/content/a33397m31wn4r2m1/
+* "Krextor – An Extensible XML→RDF Extraction Framework":https://trac.kwarc.info/swim/export/662/doc/eswc09/krextor-sfsw/slides.pdf
+
+h2. Ontologies pour les news
+
+* "Building an Ontology for NEWS Applications":http://iswc2004.semanticweb.org/posters/PID-XNVQFKVB-1090079307.pdf
+* http://www.xmlnews.org
+* "newsML":http://www.iptc.org/cms/site/single.html?channel=CH0087&document=CMS1206527546450
+* "newsML for dummies":http://xml.coverpages.org/NewsMLForDummies.pdf
+* "traduction en rdfs de newsML":http://ir.ii.uam.es/neptuno/iptc/
+* "très bon état de l'art avec enormement de liens bibliographiques sur les actualités multi médias et le web sémantique":http://www.eurecom.fr/~troncy/Publications/Troncy-ic09.pdf
+* "dataHub":http://thedatahub.org/
+
+h2. Ontologies pour les écrans de diffusion
+
+"une ontologie plutôt basée sur les vidéos":http://en.wikipedia.org/wiki/Large_Scale_Concept_Ontology_for_Multimedia
+
+
+h1. Ou publier
+
+"coloc isko: avant le 30 janvier, je ne suis pas trop dans le thème":http://www.isko-france.asso.fr/?q=node/2
+"ic 2011: avant le 8 février":http://ic2011.liris.cnrs.fr/site/doku.php?id=dates
+"swcs2 2012 12 fevrier":https://sites.google.com/site/swcs2012/
