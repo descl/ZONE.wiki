@@ -1,0 +1,16 @@
+h3. Le web sémantique
+
+Dans un premier temps je dois pouvoir fournir un rdf annotant des infos contenus dans un flux rss. Pour l'annotation je peux utiliser le projet opencalais qui fait de l'annotation de news en se basant sur leurs contenu et notament permet de récupérer les villes "source":http://www.opencalais.com/documentation/calais-web-service-api/calais-semantic-metadata-french/entities-index-and-definitions- 
+Cette étape va me permettre de générer un fichier rdf utilisant plusieurs ontologies sur les news et en passant par opencalais.
+
+Je dois donc avoir un prototype de cette recherche rapidement afin de passer à l'étape suivante.
+
+h3. Les lignes de produit
+
+Dans un second temps je dois raccrocher mon travail sur le web sémantique avec le projet yourcast. Pour cela je pourrais chercher des scénarios d'affichage des news et créer des patrons de requetes
+
+h3. Exemples:
+
+* Afficher des news locales de manière très synthétique (max 50cas.)
+* Afficher des news détaillées avec photos sur le thème des finances.
+* Afficher uniquement une news à destinations de personnes handicapés (max 50 car. et très facile à comprendre, sur un thème ludique).
