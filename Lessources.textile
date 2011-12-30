@@ -25,4 +25,4 @@ h2. A voir plus tard:
 * [[SourcesTwitter]]
 * [[SourcesEDT]]
 
-http://redmine.polytech.unice.fr/redmine/projects/si5pfe2011-08/repository/show/codesjSeduite/v1-XMLs
+[[http://redmine.polytech.unice.fr/redmine/projects/si5pfe2011-08/repository/show/codesjSeduite/v1-XMLs]]
