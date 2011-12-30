@@ -43,7 +43,7 @@ h2. Ontologies pour les écrans de diffusion
 "une ontologie plutôt basée sur les vidéos":http://en.wikipedia.org/wiki/Large_Scale_Concept_Ontology_for_Multimedia
 
 
-h1. Ou publier
+h1. Ou publier un article lié au projet
 
 "coloc isko: avant le 30 janvier, je ne suis pas trop dans le thème":http://www.isko-france.asso.fr/?q=node/2
 "ic 2011: avant le 8 février":http://ic2011.liris.cnrs.fr/site/doku.php?id=dates
