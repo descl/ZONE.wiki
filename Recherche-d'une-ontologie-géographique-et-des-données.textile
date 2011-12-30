@@ -1,0 +1,74 @@
+h1. OntologieGeographique
+
+* L'insee propose un fichier Xls contenant toutes les communes / départements et régions http://www.insee.fr/fr/bases-de-donnees/default.asp?page=statistiques-locales/reg-dep-vil.htm
+!2011-12-10-112256.png!
+* L'insee propose aussi les infos au format RDF :) http://rdf.insee.fr/geo/ le jeu de données n'est cependant pas exploitable dans coreze en l'état, il faut supprimer les blankspace en début de chaque fichier rdf. Nous allons donc utiliser ces données qui contiennent toutes les infos necessaires à l'échelle de la France. Cependant nous aurions par exemple pu utiliser DBpedia pour avoir une réponse à l'échelle mondiale.
+
+
+
+
+Comment récupérer le département quand on connaît la ville (version 0 mais qui marche):
+<pre><code class="ruby">
+Select ?departement WHERE{ 
+
+   ?departement rdf:type <http://rdf.insee.fr/geo/Departement>
+   ?departement <http://rdf.insee.fr/geo/chef-lieu> ?chefLieuDep
+   ?chefLieuDep<http://rdf.insee.fr/geo/code_commune> ?codeChefLieu
+
+
+   ?ville <http://rdf.insee.fr/geo/chef-lieu> ?chefLieuVille
+   ?chefLieuVille <http://rdf.insee.fr/geo/code_commune> ?codeChefLieu
+   ?ville <http://rdf.insee.fr/geo/nom> ?nomVille
+   FILTER(regex(str(?nomVille), 'Toulon', 'i')) 
+}
+</code></pre>
+
+
+Une version 1 qui est un peut plus intelligente et qui surtout utilise toute la puissance du web sémantique: 
+<pre><code class="ruby">
+PREFIX geo: <http://rdf.insee.fr/geo/>
+
+SELECT  DISTINCT ?nom ?type WHERE{
+	?entite geo:nom ?nom
+	?entite rdf:type ?type
+	{ 
+		?ville geo:nom ?nomVille
+		?entite geo:subdivision* ?ville
+		FILTER(regex(str(?nomVille), 'seyne', 'i'))
+	}
+	FILTER(?type != geo:Pays_ou_Territoire)
+}
+</code></pre>
+
+Et la réponse associée:
+<pre><code class="xml">
+<results>
+<result>
+<binding name='nom'><literal xml:lang='fr'>Toulon</literal></binding>
+<binding name='type'><uri>http://rdf.insee.fr/geo/Arrondissement</uri></binding>
+</result>
+<result>
+<binding name='nom'><literal xml:lang='fr'>La Seyne-sur-Mer</literal></binding>
+<binding name='type'><uri>http://rdf.insee.fr/geo/Canton</uri></binding>
+</result>
+<result>
+<binding name='nom'><literal xml:lang='fr'>La Seyne-sur-Mer</literal></binding>
+<binding name='type'><uri>http://rdf.insee.fr/geo/Commune</uri></binding>
+</result>
+<result>
+<binding name='nom'><literal xml:lang='fr'>Var</literal></binding>
+<binding name='type'><uri>http://rdf.insee.fr/geo/Departement</uri></binding>
+</result>
+<result>
+<binding name='nom'><literal xml:lang='fr'>France</literal></binding>
+<binding name='type'><uri>http://rdf.insee.fr/geo/Pays</uri></binding>
+</result>
+<result>
+<binding name='nom'><literal xml:lang='fr'>Provence-Alpes-Côte d'Azur</literal></binding>
+<binding name='type'><uri>http://rdf.insee.fr/geo/Region</uri></binding>
+</result>
+</results>
+</code></pre>
+
+
+
