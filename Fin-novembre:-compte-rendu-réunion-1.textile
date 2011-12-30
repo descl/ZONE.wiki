@@ -1,0 +1,33 @@
+h1. Reunion1
+
+h2. Les deux orientations possibles
+
+Nous avons vu deux moyens distincts d'orienter le projet:
+
+h3. Filtres d'informations mis en place sur l'afficheur
+
+Ici le but est pour chaque type de source de définir quels informations nous souhaitons afficher. Pour une source affichant des news nous pouvons ainsi choisir si l'on veut afficher que des news liées à l'informatique/science/politique/médecine/droit...
+Cette solution nécessite d'utiliser une ontologie de domaine permettant de trier des news voir d'autres ontologies sur d'autres domaines pour les autres sources (par ex. le programme tv?).
+Il serait bon de pouvoir modéliser d'autres sources que juste les news.
+Exemple d'afficher uniquement les éléments de l'ical liés à un mot (séminaire/conférence, ..)
+
+h3. Aide aux politiques d'affichages coté configuration de la ligne de produit
+
+On a un ensemble de sources et de paramètres d'affichage pour chaque source et l'on souhaite aider l'utilisateur à configurer la ligne de produit au moment de l'installation. Si possible à l'aide d'un langage naturel l'utilisateur indique ce qu'il souhaite avoir sur son écran et l'on organise cela pour son besoin.
+
+Nécessite d'avoir une description de chaque source (en RDF). 
+Il faut savoir dans quel context on exige quelle politique (hall -> grand public, handicapés-> grosse écriture, nuit -> sombre...)
+
+
+
+h2. Les transformations XML -> RDF
+
+h2. Idée de planning
+
+# Quelles sources on utilise?
+# Identification des fichiers XML associés aux sources
+# -
+# -
+# -
+# Intégration dans YourCast
+# Publication IC2011 => avant le 8 février: http://ic2011.liris.cnrs.fr/site/doku.php?id=dates
