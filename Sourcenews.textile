@@ -1,0 +1,11 @@
+h1. SourceNews
+
+source:codesjSeduite/v1-XMLs/news.xml
+"source d'info TV5 utilisée":http://www.tv5.org/cms/chaine-francophone/Widgets-et-flux-RSS/p-2067-Widgets-et-flux-RSS-les-essentiels-de-TV5MONDE.htm
+On constate que sur la source TV5 le flux rss ne contient pas énormément d'informations. Il serait donc difficile de faire un tris efficace la dedans. J'ai donc pensé à trouver une source d'informations plus fournis et je suis en train de voir comment exploiter google news pour qu'il me rende que des brèves (news courtes) a exploiter.
+
+
+
+h1. Critères d'analyse du flux:
+
+Selon un mot clé choisi par l’utilisateur
