@@ -1,31 +1,22 @@
 h1. LesSources
 
+h2. Exploitables dans une première étude:
 
-+h2. Exploitables dans une première étude:+
+* *Calendar*: source:codesjSeduite/v1-XMLs/calendar.xml
+* *Feed*: source:codesjSeduite/v1-XMLs/feed.xml
+* [[SourceNews]]
+* *TV*: source:codesjSeduite/v1-XMLs/tv.xml
 
-h3. Calendar:
-source:codesjSeduite/v1-XMLs/calendar.xml
+h2. Nouveaux services
 
-
-h3. Feed:
-source:codesjSeduite/v1-XMLs/feed.xml
-
-h3. [[SourceNews]]
-
-
-h3. TV:
-source:codesjSeduite/v1-XMLs/tv.xml
-
-+h2. Nouveaux services+
-
-h3. *Bus*:
+* *Bus*
 Le but serait d'afficher les prochains bus en départ de l’arrêt de bus le plus proche de l'écran. Typiquement sur polytech il est très interessant de voir l'heure de départ du prochain bus en direction de Nice ou d'Antibes.
 
-h3. Forum:
+* *Forum*
 Affiche les derniers messages passées sur le forum de l'école. http://polytechnice.com
 
 
-+h2. A voir plus tard:+
+h2. A voir plus tard:
 
 * [[SourcesImages]]
 * [[SourcesHyperLoc]]
@@ -35,10 +26,3 @@ Affiche les derniers messages passées sur le forum de l'école. http://polytech
 * [[SourcesEDT]]
 
 http://redmine.polytech.unice.fr/redmine/projects/si5pfe2011-08/repository/show/codesjSeduite/v1-XMLs
-
-
-
-
-
-
-{{include(repository/codesjSeduite/v1-XMLs/calendar.xml)}}
