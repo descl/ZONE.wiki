@@ -8,12 +8,12 @@ h1. Sources d'informations
 
 h1. Avancement
 
-* 12 -> 14 décembre | [[Avancement14dec| Avancement sur l'annotation du flux RSS et premier prototype de transformation]]
-* 10 -> 12 décembre | [[OntologieGeographique| Recherche d'une ontologie Géographique ET des données]]
-* 9 décembre        | [[PremierJetExtracteur| Explications sur la première version de l'extracteur]]
-* 8 décembre        | [[Reunion2| Avancement sur le sujet et redéfinition du travail à faire]]
-* 7 décembre        | [[TransformationXMLtoRDF| Transformation XML vers RDF]]
-* Fin novembre      | [[Reunion1| Fin novembre: Compte rendu réunion 1]]
+* 12 -> 14 décembre | [[Avancement sur l'annotation du flux RSS et premier prototype de transformation]]
+* 10 -> 12 décembre | [[Recherche d'une ontologie Géographique ET des données]]
+* 9 décembre        | [[Explications sur la première version de l'extracteur]]
+* 8 décembre        | [[Avancement sur le sujet et redéfinition du travail à faire]]
+* 7 décembre        | [[Transformation XML vers RDF]]
+* Fin novembre      | [[Fin novembre: Compte rendu réunion 1]]
 
 
 h1. Articles 
@@ -35,7 +35,7 @@ h2. Transformation XML->RDF
 h2. Ontologies pour les news
 
 * "Building an Ontology for NEWS Applications":http://iswc2004.semanticweb.org/posters/PID-XNVQFKVB-1090079307.pdf
-* http://www.xmlnews.org
+* [[http://www.xmlnews.org]]
 * "newsML":http://www.iptc.org/cms/site/single.html?channel=CH0087&document=CMS1206527546450
 * "newsML for dummies":http://xml.coverpages.org/NewsMLForDummies.pdf
 * "traduction en rdfs de newsML":http://ir.ii.uam.es/neptuno/iptc/
