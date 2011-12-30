@@ -1,3 +1,7 @@
+Sorry, this is working page are only in french.
+Ce wiki est destiné à garder une trace de mes travaux et au suivi de mon travail par mes encadreurs de projet de fin d'étude. Désolé pour le manque d'explications sur certaines parties.
+
+
 h1. Sources d'informations
 
 * [[LesSources]] Les différentes sources pouvant être analysées
