@@ -49,6 +49,6 @@ h2. Ontologies pour les écrans de diffusion
 
 h1. Ou publier un article lié au projet
 
-"coloc isko: avant le 30 janvier, je ne suis pas trop dans le thème":http://www.isko-france.asso.fr/?q=node/2
+"coloc isko: avant le 30 janvier, je ne suis pas trop dans le thème":http://www.isibang.ac.in/~isko/
 "ic 2011: avant le 8 février":http://ic2011.liris.cnrs.fr/site/doku.php?id=dates
-"swcs2 2012 12 fevrier":https://sites.google.com/site/swcs2012/
+"swcs2 2012 6 fevrier":https://sites.google.com/site/swcs2012/
