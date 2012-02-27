@@ -1,0 +1,10 @@
+### GoogleNews France: http://news.google.fr/news/section?pz=1&cf=all&topic=n&ict=ln
+* Besoin d'annotations géographiques précises
+* Besoin d'avoir des annotations sur les personnalités
+* Besoin d'annoter les organisations ( DGE, CGT, NPA, PS, RTL...)
+
+### GoogleNews Culture: http://news.google.fr/news/section?pz=1&cf=all&topic=e&ict=ln
+* Pas d'annotation géographique précise
+* Annotation des personnalités très importante
+
+### GoogleNews Santé: http://news.google.fr/news/section?pz=1&cf=all&topic=m&ict=ln
