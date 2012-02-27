@@ -14,4 +14,5 @@
 * Annotations informatiques ( Youtube, PHP, java, vivendi, hadopi, google, googleDocs, chrome, hp, android, ACTA, dell ...)
 * Annotations de personalitées (Sarkozy, Bayrou, ...)
 
-#"
+# News informatiques spécialisées http://linuxfr.org/news.atom ou http://feeds.macbidouille.com/macbidouille/
+* Même besoin que au dessus 
