@@ -8,6 +8,7 @@ h1. Sources d'informations
 
 h1. Avancement
 
+* 27 février | [[Travail sur le papier CIEL: exemples de flux à annoter]]
 * 12 -> 14 décembre | [[Avancement sur l'annotation du flux RSS et premier prototype de transformation]]
 * 10 -> 12 décembre | [[Recherche d'une ontologie Géographique ET des données]]
 * 9 décembre        | [[Explications sur la première version de l'extracteur]]
