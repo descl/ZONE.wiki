@@ -8,3 +8,10 @@
 * Annotation des personnalités très importante
 
 ### GoogleNews Santé: http://news.google.fr/news/section?pz=1&cf=all&topic=m&ict=ln
+
+
+### News informatiques http://www.numerama.com/rss/news.rss
+* Annotations informatiques ( Youtube, PHP, java, vivendi, hadopi, google, googleDocs, chrome, hp, android, ACTA, dell ...)
+* Annotations de personalitées (Sarkozy, Bayrou, ...)
+
+#"
