@@ -8,7 +8,7 @@ h1. Sources d'informations
 
 h1. Avancement
 
-* 28 -> 29 février | [[Premiers travaux sur le ZONEUH (Ze Ontology News Extractor User Runner]]
+* 28 -> 29 février | [[Premiers travaux sur le ZONEUR (Ze Ontology News Extractor User Runner)]]
 * 27 février | [[Travail sur le papier CIEL: exemples de flux à annoter]]
 * 05 -> 30 janvier | [[Reflections sur une modularisation de l'extracteur]]
 * 15 -> 31 décembre | [[Finalisation du code de l'extracteur]]
