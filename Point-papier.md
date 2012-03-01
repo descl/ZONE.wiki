@@ -7,5 +7,5 @@ On revient au fait que on avait dit "on genere un workflow par flux":
 
 
 ### Point du 1er mars matin
-Utiliser mendeley pour gerer la biblio 
-Nous n'allons pas parler de la notion de restriction sur les themes mais juste expliciter celle sur les langues pour gagner du temps
+* Utiliser mendeley pour gerer la biblio 
+* Nous n'allons pas parler de la notion de restriction sur les themes mais juste expliciter celle sur les langues pour gagner du temps
