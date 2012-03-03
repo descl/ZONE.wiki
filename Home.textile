@@ -8,7 +8,7 @@ h1. Sources d'informations
 
 h1. Avancement
 
-* 02 mars | [[Mise en place client WEB]]
+* 02 mars | [[Mise en place client WEB => ZONEUR is working!]]
 * 01 mars | [[Point papier]]
 * 28 -> 29 février | [[Premiers travaux sur le ZONEUR (Ze Ontology News Extractor User Runner)]]
 * 27 février | [[Travail sur le papier CIEL: exemples de flux à annoter]]
