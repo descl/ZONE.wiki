@@ -1,4 +1,4 @@
-* Les statistiques 4store http://taboogeek.zouig.org:8081/status/size/
+* Les statistiques 4store http://zone.zouig.org:8081/status/size/
 * Qualitatif: temps moyen d'accès à l'annotation:
  * WikiMeta  1s
  * OpenCalais 10s à 2min
