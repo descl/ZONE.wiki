@@ -5,7 +5,7 @@ Ce wiki est destiné à garder une trace de mes travaux et au suivi de mon trava
 
 h1. A propos du projet
 
-* [[Architecture]] Description de l'architecture technique
+* [[PFE|Architecture]] Description de l'architecture technique
 * [[Statistiques]] Statistiques d'utilisation
 * [[Travaux]] Description des travaux de recherche effectués
 
