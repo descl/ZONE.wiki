@@ -13,7 +13,7 @@ h1. A propos du projet
 h1. Avancement
 
 * 07-> 08 mars | [[PFE-Travail sur la présentation finale ]]
-* 05-> 06 mars | [[PFE-Travail sur papier + démo ]]
+* 05-> 06 mars | [[PFE-Travail sur papier et demo ]]
 * 04 mars | [[PFE-Point sur avancement (papier + pfe)]]
 * 02 mars | [[PFE-Mise en place client WEB => ZONEUR is working!]]
 * 01 mars | [[PFE-Point papier]]
