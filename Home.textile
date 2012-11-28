@@ -6,27 +6,27 @@ Ce wiki est destiné à garder une trace de mes travaux et au suivi de mon trava
 h1. A propos du projet
 
 * [[PFE-Architecture]] Description de l'architecture technique
-* [[Statistiques]] Statistiques d'utilisation
-* [[Travaux]] Description des travaux de recherche effectués
+* [[PFE-Statistiques]] Statistiques d'utilisation
+* [[PFE-Travaux]] Description des travaux de recherche effectués
 
 
 h1. Avancement
 
-* 07-> 08 mars | [[Travail sur la présentation finale ]]
-* 05-> 06 mars | [[Travail sur papier + démo ]]
-* 04 mars | [[Point sur avancement (papier + pfe)]]
-* 02 mars | [[Mise en place client WEB => ZONEUR is working!]]
-* 01 mars | [[Point papier]]
-* 28 -> 29 février | [[Premiers travaux sur le ZONEUR (Ze Ontology News Extractor User Runner)]]
-* 27 février | [[Travail sur le papier CIEL: exemples de flux à annoter]]
-* 05 -> 30 janvier | [[Reflections sur une modularisation de l'extracteur]]
-* 15 -> 31 décembre | [[Finalisation du code de l'extracteur]]
-* 12 -> 14 décembre | [[Avancement sur l'annotation du flux RSS et premier prototype de transformation]]
-* 10 -> 12 décembre | [[Recherche d'une ontologie Géographique ET des données]]
-* 9 décembre        | [[Explications sur la première version de l'extracteur]]
-* 8 décembre        | [[Avancement sur le sujet et redéfinition du travail à faire]]
-* 7 décembre        | [[Transformation XML vers RDF]]
-* Fin novembre      | [[Fin novembre: Compte rendu réunion 1]]
+* 07-> 08 mars | [[PFE-Travail sur la présentation finale ]]
+* 05-> 06 mars | [[PFE-Travail sur papier + démo ]]
+* 04 mars | [[PFE-Point sur avancement (papier + pfe)]]
+* 02 mars | [[PFE-Mise en place client WEB => ZONEUR is working!]]
+* 01 mars | [[PFE-Point papier]]
+* 28 -> 29 février | [[PFE-Premiers travaux sur le ZONEUR (Ze Ontology News Extractor User Runner)]]
+* 27 février | [[PFE-Travail sur le papier CIEL: exemples de flux à annoter]]
+* 05 -> 30 janvier | [[PFE-Reflections sur une modularisation de l'extracteur]]
+* 15 -> 31 décembre | [[PFE-Finalisation du code de l'extracteur]]
+* 12 -> 14 décembre | [[PFE-Avancement sur l'annotation du flux RSS et premier prototype de transformation]]
+* 10 -> 12 décembre | [[PFE-Recherche d'une ontologie Géographique ET des données]]
+* 9 décembre        | [[PFE-Explications sur la première version de l'extracteur]]
+* 8 décembre        | [[PFE-Avancement sur le sujet et redéfinition du travail à faire]]
+* 7 décembre        | [[PFE-Transformation XML vers RDF]]
+* Fin novembre      | [[PFE-Fin novembre: Compte rendu réunion 1]]
 
 
 h1. Articles 
