@@ -1,0 +1,1 @@
+J'ai bien avancé sur la rédaction du papier pour la conférence CIEL, j'ai énormément discuté avec Simon sur les perspectives à présenter dans l'article et sur les éléments à reprendre dans la rédaction. Catherine a aussi apportée une relecture du papier qui appuie sur le faite que je ne mets pas assez en valeur le travail que j'ai réalisé dans le cadre du projet
