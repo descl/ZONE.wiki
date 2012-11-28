@@ -4,7 +4,7 @@ h2. Exploitables dans une première étude:
 
 * *Calendar*: source:codesjSeduite/v1-XMLs/calendar.xml
 * *Feed*: source:codesjSeduite/v1-XMLs/feed.xml
-* [[SourceNews]]
+* [[PFE-SourceNews]]
 * *TV*: source:codesjSeduite/v1-XMLs/tv.xml
 
 h2. Nouveaux services
