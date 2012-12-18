@@ -1,30 +1,27 @@
-# HowTo create a new plugin
-
-## Create the project source.
+==== Create the project source. ====
 You need to create a new maven project under the ZONE-extractor folder. The organisation of the project should be like:
-* pom.xml
-* src
-  *  main
-    * java
-    * resources
-  *  test
-    * java
-    * resources
+  pom.xml
+  src
+    main
+      java
+      resources
+    test
+      java
+      resources
 
-[(more informations)](http://maven.apache.org/guides/introduction/introduction-to-the-standard-directory-layout.html)
+[http://maven.apache.org/guides/introduction/introduction-to-the-standard-directory-layout.html (more informations)]
 
 NetBeans can create this for you: File -> New Project -> Maven -> Java Application
-* name: **ZONE-plugin-_YourPluginName_**
-* Project Location: **[repoPath]/ZONE-extractor**
-* Group Id: **org.zoneproject.extractor**
-* Version: **1.0-SNAPSHOT**
-* Package: **org.zoneproject.extractor.plugin._YourPluginName_**
+* name: '''ZONE-plugin-''''''''YourPluginName'''''
+* Project Location: '''[repoPath]/ZONE-extractor'''
+* Group Id: '''org.zoneproject.extractor'''
+* Version: '''1.0-SNAPSHOT'''
+* Package: '''org.zoneproject.extractor.plugin.''''''''YourPluginName'''''
 
-## Standard POM file:
+==== Standard POM file: ====
 
-``
-<?xml version="1.0"?>
-<project xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd" xmlns="http://maven.apache.org/POM/4.0.0"
+  <?xml version="1.0"?>
+  <project xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd" xmlns="http://maven.apache.org/POM/4.0.0"
     xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
   <modelVersion>4.0.0</modelVersion>
   <parent>
@@ -36,7 +33,6 @@ NetBeans can create this for you: File -> New Project -> Maven -> Java Applicati
   <artifactId>ZONE-plugin-categorization_SVM</artifactId>
   <version>1.0-SNAPSHOT</version>
   <name>ZONE-plugin-categorization_SVM</name>
-  
   <build>
     <plugins>
       <plugin>
@@ -65,7 +61,6 @@ NetBeans can create this for you: File -> New Project -> Maven -> Java Applicati
             </configuration>
           </execution>
           <!--Run-->
-
           <execution>
             <goals>
               <goal>exec</goal>
@@ -86,7 +81,6 @@ NetBeans can create this for you: File -> New Project -> Maven -> Java Applicati
       </testResource>
     </testResources>
   </build>
-  
   <dependencies>
     <dependency>
       <groupId>org.zoneproject.extractor</groupId>
@@ -95,5 +89,4 @@ NetBeans can create this for you: File -> New Project -> Maven -> Java Applicati
       <scope>compile</scope>
     </dependency>
   </dependencies>
-</project>
-``
+  </project>
