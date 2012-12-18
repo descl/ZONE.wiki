@@ -90,3 +90,19 @@ NetBeans can create this for you: File -> New Project -> Maven -> Java Applicati
     </dependency>
   </dependencies>
   </project>
+
+You also need to edit the parent pomfile in ZONE-extractor project in order to add your module to modules list
+==== Compile and run ====
+You can specify a java file to run after the installation task (useful if you have to load datas to virtuoso data store of making algorithm initialization (useful for Supervised learning).
+The convention is calling them '''Install.java''' and '''App.java'''. You also need to add in you App.java the following constructor in order to use it in the annotation process:
+    public App(){
+        String [] tmp = {};
+        App.main(tmp);
+    }
+You can start installation process using:
+  mvn install -pl :[MyPluginName]
+Start annotation process:
+  mvn exe:java -pl :[MyPluginName]
+
+They are charged automatically from the automatic annotation process (in ''ZONE-extractor-start'' project)
+
