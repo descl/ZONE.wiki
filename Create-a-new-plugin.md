@@ -12,6 +12,7 @@ You need to create a new maven project under the ZONE-extractor folder. The orga
     * resources
 
 [(more informations)](http://maven.apache.org/guides/introduction/introduction-to-the-standard-directory-layout.html)
+
 NetBeans can create this for you: File -> New Project -> Maven -> Java Application
 * name: **ZONE-plugin-_YourPluginName_**
 * Project Location: **[repoPath]/ZONE-extractor**
@@ -20,7 +21,8 @@ NetBeans can create this for you: File -> New Project -> Maven -> Java Applicati
 * Package: **org.zoneproject.extractor.plugin._YourPluginName_**
 
 ## Standard POM file:
-`
+
+``
 <?xml version="1.0"?>
 <project xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd" xmlns="http://maven.apache.org/POM/4.0.0"
     xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
@@ -94,5 +96,4 @@ NetBeans can create this for you: File -> New Project -> Maven -> Java Applicati
     </dependency>
   </dependencies>
 </project>
-
-`
+``
