@@ -116,3 +116,18 @@ In fact code will use some class of the [https://github.com/descl/ZONE/tree/mast
 === From local jar files ===
 Run the following command:
   mvn deploy:deploy-file -Durl=file:./local-repo -Dfile=MyJarFileName.jar -DgroupId=MyJarFileName -DartifactId=MyJarFileName -Dpackaging=jar -Dversion=1.0
+
+Add the local-repo in you pom file:
+  <repositories>
+    <repository>
+      <id>local-repo</id>
+      <url>file://${basedir}/local-repo</url>
+    </repository>
+  </repositories>
+
+And the dependency in dependencies list:
+    <dependency>
+      <groupId>MyJarFileName</groupId>
+      <artifactId>MyJarFileName</artifactId>
+      <version>1.0</version>
+    </dependency>
