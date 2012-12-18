@@ -17,6 +17,6 @@ In order to compile the application use (after configurating)
 In order to start the annotation process use
 `mvn exec:java -pl ZONE-extractor-start`
 ### ZONEUR (web-client)
-`cd ZeOntologyNewsExtractorUserRunner`
-`bundle install`
-`rails s`
+    cd ZeOntologyNewsExtractorUserRunner
+    bundle install
+    rails s
