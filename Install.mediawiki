@@ -2,7 +2,27 @@
 === rails (web client) ===
 You should have [http://rubyonrails.org/download rails >= 3.2] installed in order to use the web-client 
 === [http://virtuoso.openlinksw.com/ virtuoso] (data store) ===
+
+==== For fedora (or others Linux)====
 [http://wimmics.inria.fr/projects/dbpedia/doc/index.php/D%C3%A9ploiement_de_Virtuoso HowToo install virtuoso on fedora]
+
+==== For Mac OS ====
+You can follow the tuto on http://code.google.com/p/sgvizler/wiki/HowTo_MacVirtuosoRails3Apache (it works for us), commands are:
+<pre>
+git clone https://github.com/openlink/virtuoso-opensource.git
+cd virtuoso-opensource
+brew install libtool #this are required on my machine
+brew install gawk
+./autogen.sh
+export CFLAGS="-O -m64 -mmacosx-version-min=10.8"
+./configure
+make
+make install
+echo 'export PATH="/usr/local/virtuoso-opensource/bin:$PATH"' >> ~/.bash_profile
+source ~/.bash_profile
+cd /usr/local/virtuoso-opensource/var/lib/virtuoso/db
+virtuoso-t +foreground
+</pre>
 
 === java (extraction code) ===
 [http://www.oracle.com/technetwork/java/javase/downloads/java-se-jre-7-download-432155.html Download java 1.7]
@@ -35,3 +55,4 @@ You can now start the annotation process deamon using
     cd ZeOntologyNewsExtractorUserRunner
     bundle install
     rails s
+Take a look at http://localhost:3000
