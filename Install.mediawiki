@@ -26,7 +26,10 @@ Update code according to ZONE-project:
 You need to configure the extractore in `ZONE-extractor/config/zone.properties`
 In order to compile the application use (after configurating)
 <pre>mvn install</pre>
-In order to start the annotation process use
+If some tests are not working, you can skip them using
+<pre>mvn -DskipTests install</pre>
+
+You can now start the annotation process deamon using 
 <pre>mvn exec:java -pl ZONE-extractor-start</pre>
 === ZONEUR (web-client) ===
     cd ZeOntologyNewsExtractorUserRunner
