@@ -56,3 +56,7 @@ You can now start the annotation process deamon using
     bundle install
     rails s
 Take a look at http://localhost:3000
+
+
+
+Thanks to Christian Brel for feedback
