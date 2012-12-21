@@ -1,0 +1,34 @@
+== Dependencies ==
+=== rails (web client) ===
+You should have [http://rubyonrails.org/download rails >= 3.2] installed in order to use the web-client 
+=== [http://virtuoso.openlinksw.com/ virtuoso] (data store) ===
+[http://wimmics.inria.fr/projects/dbpedia/doc/index.php/D%C3%A9ploiement_de_Virtuoso HowToo install virtuoso on fedora]
+
+=== java (extraction code) ===
+[http://www.oracle.com/technetwork/java/javase/downloads/java-se-jre-7-download-432155.html Download java 1.7]
+(work also on java 1.6).
+
+== ZONE installation ==
+=== Fork the project ===
+Create a fork of https://github.com/descl/ZONE
+Take a look at https://help.github.com/articles/fork-a-repo in order to learn more about forks.
+
+Get the code:
+# Fetch code from your repo: <pre>git clone https://github.com/[YOURLOGIN]/ZONE.git</pre>
+# Link your fork code repo to the "official" repo <pre>git remote add upstream https://github.com/descl/ZONE</pre>
+# download the ZONE project code <pre>git fetch upstream</pre>
+
+Update code according to ZONE-project:
+# Download code from ZONE "official" repo <pre>git fetch upstream</pre>
+# Merge code from the official repo with your code: <pre>git merge upstream/master</pre>
+
+=== ZONE-extractor (extractor) ===
+You need to configure the extractore in `ZONE-extractor/config/zone.properties`
+In order to compile the application use (after configurating)
+<pre>mvn install</pre>
+In order to start the annotation process use
+<pre>mvn exec:java -pl ZONE-extractor-start</pre>
+=== ZONEUR (web-client) ===
+    cd ZeOntologyNewsExtractorUserRunner
+    bundle install
+    rails s
