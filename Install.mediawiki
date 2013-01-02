@@ -2,6 +2,8 @@
 === rails (web client) ===
 You should have [http://rubyonrails.org/download rails >= 3.2] installed in order to use the web-client 
 === [http://virtuoso.openlinksw.com/ virtuoso] (data store) ===
+=== If you want to use Passenger phusion ===
+http://code.google.com/p/phusion-passenger/issues/detail?id=113
 
 ==== For fedora (or others Linux)====
 [http://wimmics.inria.fr/projects/dbpedia/doc/index.php/D%C3%A9ploiement_de_Virtuoso HowToo install virtuoso on fedora]
