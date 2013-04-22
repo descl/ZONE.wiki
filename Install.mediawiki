@@ -1,14 +1,15 @@
-== Dependencies ==
-=== rails (web client) ===
-You should have [http://rubyonrails.org/download rails >= 3.2] installed in order to use the web-client 
+= Dependencies =
+== rails (web client) ==
+You should have [http://rubyonrails.org/download rails >= 3.2] installed in order to use the web-client.
+
 If you want to use Passenger phusion: http://code.google.com/p/phusion-passenger/issues/detail?id=113
 
-=== Virtuoso (data store) ===
+== Virtuoso (data store) ==
 [http://virtuoso.openlinksw.com/ Virtuoso] is used to store extracted news. 
-==== For fedora (or others Linux)====
+=== For fedora (or others Linux)===
 [http://wimmics.inria.fr/projects/dbpedia/doc/index.php/D%C3%A9ploiement_de_Virtuoso HowToo install virtuoso on fedora]
 
-==== For Mac OS ====
+=== For Mac OS ===
 You can follow the tuto on http://code.google.com/p/sgvizler/wiki/HowTo_MacVirtuosoRails3Apache (it works for us), commands are:
 <pre>
 git clone https://github.com/openlink/virtuoso-opensource.git
@@ -26,25 +27,25 @@ cd /usr/local/virtuoso-opensource/var/lib/virtuoso/db
 virtuoso-t +foreground
 </pre>
 
-=== java (extraction code) ===
+== java (extraction code) ==
 [http://www.oracle.com/technetwork/java/javase/downloads/java-se-jre-7-download-432155.html Download java 1.7]
 (work also on java 1.6).
 
-== ZONE installation ==
-=== Fork the project ===
+= ZONE installation =
+== Fork the project ==
 Create a fork of https://github.com/descl/ZONE
 Take a look at https://help.github.com/articles/fork-a-repo in order to learn more about forks.
 
-====Get the code====
+===Get the code===
 # Fetch code from your repo: <pre>git clone https://github.com/[Your Login]/ZONE.git</pre>
 # Link your fork code repo to the "official" repo <pre>git remote add upstream https://github.com/descl/ZONE</pre>
 # download the ZONE project code <pre>git fetch upstream</pre>
 
-====Update code according to ZONE-project====
+===Update code according to ZONE-project===
 # Download code from ZONE "official" repo <pre>git fetch upstream</pre>
 # Merge code from the official repo with your code: <pre>git merge upstream/master</pre>
 
-=== ZONE-extractor (extractor) ===
+== ZONE-extractor (extractor) ==
 You need to configure the extractor in `ZONE-extractor/config/zone.properties`
 In order to compile the application use (after configurating)
 <pre>mvn install</pre>
@@ -53,8 +54,8 @@ If some tests are not working, you can skip them using
 
 You can now start the annotation process deamon using 
 <pre>mvn exec:java -pl ZONE-extractor-start</pre>
-=== ZONEUR (web-client) ===
-    cd ZeOntologyNewsExtractorUserRunner
+== ZONE-watcher (web-client) ==
+    cd ZONE-watcher
     bundle install
     rails s
 Take a look at http://localhost:3000
