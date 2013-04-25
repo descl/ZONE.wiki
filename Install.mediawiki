@@ -28,7 +28,7 @@ virtuoso-t +foreground
 </pre>
 
 == java (extraction code) ==
-[http://www.oracle.com/technetwork/java/javase/downloads/java-se-jre-7-download-432155.html Download java 1.7]
+[http://www.oracle.com/technetwork/java/javase/downloads/jdk7-downloads-1880260.html Download java JDK 1.7]
 (work also on java 1.6).
 
 = ZONE installation =
