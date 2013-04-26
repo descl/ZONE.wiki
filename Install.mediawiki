@@ -46,7 +46,7 @@ Take a look at https://help.github.com/articles/fork-a-repo in order to learn mo
 # Merge code from the official repo with your code: <pre>git merge upstream/master</pre>
 
 == ZONE-extractor (extractor) ==
-'''You need to configure the extractor in `ZONE-extractor/config/zone.properties` setting your virtuoso password'''
+'''You need to configure the extractor in `ZONE-extractor/config/zone.properties` setting your virtuoso password (acording to zone.properties.example)'''
 
 In order to compile the application use (after configurating)
 <pre>mvn install</pre>
@@ -56,6 +56,7 @@ If some tests are not working, you can skip them using
 You can now start the annotation process deamon using 
 <pre>mvn exec:java -pl ZONE-extractor-start</pre>
 == ZONE-watcher (web-client) ==
+'''You need to configure the extractor in `config/config.yml` setting your virtuoso password (acording to config.yml.example)'''
     cd ZONE-watcher
     bundle install
     rails s
