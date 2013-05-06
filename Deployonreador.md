@@ -20,11 +20,13 @@ git clone https://github.com/descl/ZONE
 
 
 ##Capistrano: following https://gist.github.com/jrochkind/2161449
+run on my computer (not on server)
+
 gem install capistrano
 cd /appli/ZONE/ZONE-Watcher
 capify .
 vim Capfile <= uncomment "load 'deploy/assets'"
-
+vim config/deploy.rb according to [[Deployonreador/config_deploy.rb]]
 
 
 #The Annotation server: **zone-project2**
