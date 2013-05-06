@@ -10,3 +10,27 @@ Here is a doc about how I installed the production servers for reador service
 
 ## Rails: following http://doc.ubuntu-fr.org/rubyonrails
 ` sudo apt-get install curl git-core build-essential zlib1g-dev libssl-dev libreadline6-dev gem libyaml-dev`
+
+`curl -L https://get.rvm.io | bash -s stable --autolibs=3 --rails`
+
+
+##Get code:
+cd /appli
+git clone https://github.com/descl/ZONE
+
+
+##Capistrano: following https://gist.github.com/jrochkind/2161449
+gem install capistrano
+cd /appli/ZONE/ZONE-Watcher
+capify .
+vim Capfile <= uncomment "load 'deploy/assets'"
+
+
+
+#The Annotation server: **zone-project2**
+##Tools:
+sudo apt-get install curl git-core
+
+##Get code:
+cd /appli
+git clone https://github.com/descl/ZONE
