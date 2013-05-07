@@ -1,8 +1,9 @@
 Here is a doc about how I installed the production servers for reador service
-#on my computer
-##install rvm
+#on my personal computer
     curl -L https://get.rvm.io | bash -s stable --autolibs=3 --rails
-    rvm install 1.9.3
+    gem install rvm-capistrano
+    cap deploy:setup
+    cap deploy
 
 
 # The Client server: **zone-project1**
