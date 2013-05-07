@@ -1,9 +1,8 @@
 Here is a doc about how I installed the production servers for reador service
 #on my computer
-install rvm
-`curl -L https://get.rvm.io | bash -s stable --autolibs=3 --rails`
-
-`rvm install 1.9.3`
+##install rvm
+    curl -L https://get.rvm.io | bash -s stable --autolibs=3 --rails
+    rvm install 1.9.3
 
 
 # The Client server: **zone-project1**
