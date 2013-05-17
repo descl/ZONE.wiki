@@ -40,5 +40,10 @@ vim config/deploy.rb according to [[Deployonreador/config_deploy.rb]]
 sudo apt-get install curl git-core
 
 ##Get code:
-cd /appli
-git clone https://github.com/descl/ZONE
+can be made directly from your computer using capistrano and "cap deploy:setup; cap deploy"
+
+## configure apache
+gem install passenger
+apt-get install libcurl4-openssl-dev ruby-dev rubygems rake apache2-threaded-dev libapr1-dev libaprutil1-dev
+/usr/bin/gem install rack
+/usr/local/rvm/gems/ruby-2.0.0-p0/gems/passenger-4.0.2/bin/passenger-install-apache2-module
