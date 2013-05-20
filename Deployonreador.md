@@ -38,7 +38,9 @@ vim config/deploy.rb according to [[Deployonreador/config_deploy.rb]]
 #The Annotation server: **zone-project2**
 ##Tools:
 sudo apt-get install curl git-core
-
+curl -L https://get.rvm.io | bash -s stable --ruby
+gem install bundler
+gem install rake
 ##Get code:
 can be made directly from your computer using capistrano and "cap deploy:setup; cap deploy"
 
