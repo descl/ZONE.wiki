@@ -11,7 +11,7 @@ Here is a doc about how I installed the production servers for reador service
     git clone https://github.com/descl/ZONE
 
 ##Install tools:
-    sudo aptitude install maven openjdk-6-jdk
+    sudo aptitude install maven openjdk-7-jdk openjdk-7-jre
 
 
 
