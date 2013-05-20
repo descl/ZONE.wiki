@@ -5,47 +5,49 @@ Here is a doc about how I installed the production servers for reador service
     cap deploy:setup
     cap deploy
 
+#The Annotation server: **zone-project1**
+##Get code:
+    cd /appli
+    git clone https://github.com/descl/ZONE
 
-# The Client server: **zone-project1**
+##Install tools:
+    sudo aptitude install maven
+
+
+
+
+
+# The Client server: **zone-project2**
+
 ## Virtuoso (semantic database): following http://ods.openlinksw.com/wiki/main/Main/VOSUbuntuNotes
-` sudo apt-get update`
-
-`  sudo aptitude install  virtuoso-opensource` => set secret password for virtuoso (error message saying that he choose the default pass => need to be change manually)
-
-`  sudo apt-get install links`
+    sudo apt-get update
+    sudo aptitude install  virtuoso-opensource # set secret password for virtuoso (error message saying that he choose the default pass => need to be change manually)
+    sudo apt-get install links
 
 ## Rails: following http://doc.ubuntu-fr.org/rubyonrails
-` sudo apt-get install curl git-core build-essential zlib1g-dev libssl-dev libreadline6-dev gem libyaml-dev`
-
-`curl -L https://get.rvm.io | bash -s stable --autolibs=3 --rails`
-
-
-##Get code:
-cd /appli
-git clone https://github.com/descl/ZONE
+    sudo apt-get install curl git-core build-essential zlib1g-dev libssl-dev libreadline6-dev gem libyaml-dev
+    curl -L https://get.rvm.io | bash -s stable --autolibs=3 --rails
 
 
 ##Capistrano: following https://gist.github.com/jrochkind/2161449
 run on my computer (not on server)
+    gem install capistrano
+    cd /appli/ZONE/ZONE-Watcher
+    capify .
+    vim Capfile <= uncomment "load 'deploy/assets'"
+    vim config/deploy.rb according to [[Deployonreador/config_deploy.rb]]
 
-gem install capistrano
-cd /appli/ZONE/ZONE-Watcher
-capify .
-vim Capfile <= uncomment "load 'deploy/assets'"
-vim config/deploy.rb according to [[Deployonreador/config_deploy.rb]]
 
-
-#The Annotation server: **zone-project2**
 ##Tools:
-sudo apt-get install curl git-core
-curl -L https://get.rvm.io | bash -s stable --ruby
-gem install bundler
-gem install rake
+    sudo apt-get install curl git-core
+    curl -L https://get.rvm.io | bash -s stable --ruby
+    gem install bundler
+    gem install rake
 ##Get code:
-can be made directly from your computer using capistrano and "cap deploy:setup; cap deploy"
+can be made directly from your computer using capistrano and: `cap deploy:setup; cap deploy`
 
 ## configure apache
-gem install passenger
-apt-get install libcurl4-openssl-dev ruby-dev rubygems rake apache2-threaded-dev libapr1-dev libaprutil1-dev
-/usr/bin/gem install rack
-/usr/local/rvm/gems/ruby-2.0.0-p0/gems/passenger-4.0.2/bin/passenger-install-apache2-module
+    gem install passenger
+    apt-get install libcurl4-openssl-dev ruby-dev rubygems rake apache2-threaded-dev libapr1-dev libaprutil1-dev
+    /usr/bin/gem install rack
+    /usr/local/rvm/gems/ruby-2.0.0-p0/gems/passenger-4.0.2/bin/passenger-install-apache2-module
