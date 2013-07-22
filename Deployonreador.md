@@ -25,7 +25,7 @@ Here is a doc about how I installed the production servers for reador service
     sudo apt-get install links
 
 ### (re)Start virtuoso
-    http://rss.leparisien.fr/leparisien/rss/une.xml
+    sudo /etc/init.d/virtuoso-opensource-6.1 restart
 
 ### Backups for virtuoso
 * In `/etc/virtuoso-opensource-6.1/virtuoso.ini` set `DirsAllowed = ., /usr/share/virtuoso-opensource-6.1/vad, /auto/backup/zone-project2/bases/DUMP/virtuoso`
