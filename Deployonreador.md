@@ -27,6 +27,14 @@ Here is a doc about how I installed the production servers for reador service
 ### (re)Start virtuoso
     http://rss.leparisien.fr/leparisien/rss/une.xml
 
+### Backups for virtuoso
+* In `/etc/virtuoso-opensource-6.1/virtuoso.ini` set `DirsAllowed = ., /usr/share/virtuoso-opensource-6.1/vad, /auto/backup/zone-project2/bases/DUMP/virtuoso`
+* restart virtuoso
+* go to virtuoso admin panel > System Admin > Backup
+* add the folder in backup directories, set name scheduling save.
+
+
+
 ## Rails: following http://doc.ubuntu-fr.org/rubyonrails
     sudo apt-get install curl git-core build-essential zlib1g-dev libssl-dev libreadline6-dev gem libyaml-dev
     curl -L https://get.rvm.io | bash -s stable --autolibs=3 --rails
