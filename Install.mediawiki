@@ -6,6 +6,12 @@ If you want to use Passenger phusion: http://code.google.com/p/phusion-passenger
 
 == Virtuoso (data store) ==
 [http://virtuoso.openlinksw.com/ Virtuoso] is used to store extracted news. 
+
+=== General config:
+You should activate the [http://boards.openlinksw.com/phpBB3/viewtopic.php?f=12&t=900 indexing process] (for bif:contains to work)
+    DB.DBA.RDF_OBJ_FT_RULE_ADD (null, null, 'All');
+    DB.DBA.VT_INC_INDEX_DB_DBA_RDF_OBJ ();
+
 === For fedora (or others Linux)===
 [http://wimmics.inria.fr/projects/dbpedia/doc/index.php/D%C3%A9ploiement_de_Virtuoso HowToo install virtuoso on fedora]
 
