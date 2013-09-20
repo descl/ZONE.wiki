@@ -62,3 +62,13 @@ can be made directly from your computer using capistrano and: `cap deploy:setup;
     apt-get install libcurl4-openssl-dev ruby-dev rubygems rake apache2-threaded-dev libapr1-dev libaprutil1-dev
     /usr/bin/gem install rack
     /usr/local/rvm/gems/ruby-2.0.0-p0/gems/passenger-4.0.2/bin/passenger-install-apache2-module
+
+
+#Bugs related to charsets encoding:
+You need to have in your config files the connexion file parameters for charset encoding as: localhost:1111/charset=UTF-8/log_enable=2
+
+If you need to manually delete an item:  
+    SELECT ?uri ?date   WHERE{  ?uri <http://purl.org/rss/1.0/title> ?title .?title bif:contains "Lonely". ?uri <http://purl.org/rss/1.0/pubDateTime> ?date.  ?uri <http://zone-project.org/model/plugins/ExtractArticlesContent> ?deps0 . OPTIONAL {?uri <http://zone-project.org/model/plugins/WikiMeta> ?pluginDefined.  } FILTER (!bound(?pluginDefined)) } LIMIT 50
+
+And then 
+    DELETE{?b ?c ?d}  where {?b ?a "1378036801000". ?b ?c ?d} LIMIT 100
