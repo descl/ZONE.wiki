@@ -13,8 +13,11 @@ Here is a doc about how I installed the production servers for reador service
 ##Install tools:
     sudo aptitude install maven openjdk-7-jdk openjdk-7-jre
 
+##Install tmux v1.8
+get code on http://sourceforge.net/projects/tmux/files/tmux/tmux-1.8/tmux-1.8.tar.gz/download?use_mirror=garr
+you need the 1.8 because of memory leaks in previous versions.
 
-
+Install aptitude install libevent-dev ncurses-dev
 
 
 # The Client server: **zone-project2**
