@@ -19,6 +19,14 @@ you need the 1.8 because of memory leaks in previous versions.
 
 Install aptitude install libevent-dev ncurses-dev
 
+##install spotlight
+wget http://spotlight.sztaki.hu/downloads/en.tar.gz
+tar -xzf en.tar.gz
+wget http://spotlight.sztaki.hu/downloads/dbpedia-spotlight.jar
+java -Xmx10G -jar dbpedia-spotlight.jar ./en http://localhost:2222/rest;
+
+
+
 
 # The Client server: **zone-project2**
 
