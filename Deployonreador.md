@@ -17,13 +17,14 @@ Here is a doc about how I installed the production servers for reador service
 get code on http://sourceforge.net/projects/tmux/files/tmux/tmux-1.8/tmux-1.8.tar.gz/download?use_mirror=garr
 you need the 1.8 because of memory leaks in previous versions.
 
-Install aptitude install libevent-dev ncurses-dev
+    Install aptitude install libevent-dev ncurses-dev
 
 ##install spotlight
-wget http://spotlight.sztaki.hu/downloads/en.tar.gz
-tar -xzf en.tar.gz
-wget http://spotlight.sztaki.hu/downloads/dbpedia-spotlight.jar
-java -Xmx10G -jar dbpedia-spotlight.jar ./en http://localhost:2222/rest;
+    sudo aptitude install openjdk-7-jre
+    wget http://spotlight.sztaki.hu/downloads/en.tar.gz
+    tar -xzf en.tar.gz
+    wget http://spotlight.sztaki.hu/downloads/dbpedia-spotlight.jar
+    java -Xmx10G -jar dbpedia-spotlight.jar ./en http://localhost:2222/rest;
 
 
 
