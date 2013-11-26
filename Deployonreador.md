@@ -84,3 +84,6 @@ If you need to manually delete an item:
 
 And then 
     DELETE{?b ?c ?d}  where {?b ?a "1378036801000". ?b ?c ?d} LIMIT 100
+
+#ask to remove all offline tags on rss feeds
+    DELETE {?uri <http://zone-project.org/model/sources#offline> "true" }  WHERE {?uri <http://zone-project.org/model/sources#offline> "true" }
