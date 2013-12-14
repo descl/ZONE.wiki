@@ -1,0 +1,1 @@
+DELETE {?a <http://zone-project.org/model/plugins/ExtractArticlesContent#result> ?b} where {?a <http://zone-project.org/model/plugins/ExtractArticlesContent#result> ?b.  ?a <http://purl.org/rss/1.0/pubDateTime> ?date. FILTER(xsd:decimal(?date) < 1376000897000)}  LIMIT 100000
