@@ -45,7 +45,11 @@ you need the 1.8 because of memory leaks in previous versions.
 * go to virtuoso admin panel > System Admin > Backup
 * add the folder in backup directories, set name scheduling save.
 
-
+### limitations read files:
+http://kudithipudi.org/2012/03/14/how-to-increasing-number-of-processes-that-can-be-run-by-a-user-in-linux/
+Edit file /etc/security/limits.conf
+    * soft nofile 100000
+    * hard nofile 160000
 
 ## Rails: following http://doc.ubuntu-fr.org/rubyonrails
     sudo apt-get install curl git-core build-essential zlib1g-dev libssl-dev libreadline6-dev gem libyaml-dev
