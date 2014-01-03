@@ -51,6 +51,10 @@ Edit file /etc/security/limits.conf
     * soft nofile 100000
     * hard nofile 160000
 
+ulimit -Sn 9999999
+ulimit -Hn 9999999
+
+
 ## Rails: following http://doc.ubuntu-fr.org/rubyonrails
     sudo apt-get install curl git-core build-essential zlib1g-dev libssl-dev libreadline6-dev gem libyaml-dev
     curl -L https://get.rvm.io | bash -s stable --autolibs=3 --rails
