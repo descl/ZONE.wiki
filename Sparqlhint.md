@@ -4,26 +4,12 @@ select count(?a) where {?a <http://zone-project.org/model/plugins/ExtractArticle
 
 
 
-Request in order to add triples for hashatags when they contains UpperCase and are not already copied
+## Request in order to add triples for hashatags when they contains UpperCase and are not already copied
 
-insert {?concept <http://zone-project.org/model/plugins/twitter#hashtag> ?tagl.}  
-WHERE { 
-
-?concept <http://zone-project.org/model/plugins/twitter#hashtag> ?tagB.
-{select ?concept, ?tag, iri(LCASE(str(?tag))) AS ?tagl WHERE { ?concept <http://zone-project.org/model/plugins/twitter#hashtag> ?tag .FILTER( str(?tag) != LCASE(str(?tag))) }}
-
-FILTER(?tagB != ?tagl)
-
- }LIMIT 100000
-
-
-delete tags with upper case
-insert {?concept <http://zone-project.org/model/plugins/twitter#hashtag> ?tagl.}  
-WHERE { 
-
-?concept <http://zone-project.org/model/plugins/twitter#hashtag> ?tagB.
-{select ?concept, ?tag, iri(LCASE(str(?tag))) AS ?tagl WHERE { ?concept <http://zone-project.org/model/plugins/twitter#hashtag> ?tag .FILTER( str(?tag) != LCASE(str(?tag))) }}
-
-FILTER(?tagB != ?tagl)
-
- }LIMIT 100000
+delete {?concept <http://zone-project.org/model/plugins/twitter#hashtag> ?tag .} 
+WHERE 
+{ 
+{select ?concept, IRI(LCASE(str(?tag))) AS ?tt,?tag WHERE { ?concept <http://zone-project.org/model/plugins/twitter#hashtag> ?tag .FILTER( str(?tag) != LCASE(str(?tag))) }
+LIMIT 100000
+}
+}
