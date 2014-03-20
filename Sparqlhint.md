@@ -13,3 +13,7 @@ WHERE
 LIMIT 100000
 }
 }
+
+## remove triples containing uri
+
+`DELETE{ ?a ?d ?e} where {?a <http://purl.org/rss/1.0/pubDateTime>  ?b. ?a ?d ?e FILTER (isURI(?b))}`
