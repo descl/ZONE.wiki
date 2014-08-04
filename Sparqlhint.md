@@ -17,3 +17,7 @@ LIMIT 100000
 ## remove triples containing uri
 
 `DELETE{ ?a ?d ?e} where {?a <http://purl.org/rss/1.0/pubDateTime>  ?b. ?a ?d ?e FILTER (isURI(?b))}`
+
+
+## add a triple for all tweets with bif:concat
+> insert{?a <http://zone-project.org/model/plugins/twitter#authorURI>   `iri(bif:concat("https://twitter.com/",SUBSTR( xsd:string(?author), 2)))` } where {?a <http://zone-project.org/model/plugins/twitter#author> ?author. OPTIONAL{?a <http://zone-project.org/model/plugins/twitter#authorURI> ?d.} FILTER( !bound(?d)) } LIMIT 10000000
