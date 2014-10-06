@@ -21,3 +21,20 @@ LIMIT 100000
 
 ## add a triple for all tweets with bif:concat
 > insert{?a <http://zone-project.org/model/plugins/twitter#authorURI>   `iri(bif:concat("https://twitter.com/",SUBSTR( xsd:string(?author), 2)))` } where {?a <http://zone-project.org/model/plugins/twitter#author> ?author. OPTIONAL{?a <http://zone-project.org/model/plugins/twitter#authorURI> ?d.} FILTER( !bound(?d)) } LIMIT 10000000
+
+
+
+
+
+insert{?uri rdf:type <http://zone-project.org/model/sources#RSS>} WHERE {
+?uri rdf:type <http://zone-project.org/model/sources#Source>.
+
+FILTER (!bif:exists ((select (1) where { ?uri rdf:type <http://zone-project.org/model/sources#twitter/author> } )))
+FILTER (!bif:exists ((select (1) where { ?uri rdf:type <http://zone-project.org/model/sources#twitter/hashtag> } )))
+FILTER (!bif:exists ((select (1) where { ?uri rdf:type <http://zone-project.org/model/sources#twitter/timeline> } )))
+FILTER (!bif:exists ((select (1) where { ?uri rdf:type <http://zone-project.org/model/sources#instagram/hashtag> } )))
+FILTER (!bif:exists ((select (1) where { ?uri rdf:type <http://zone-project.org/model/sources#instagram/author> } )))
+FILTER (!bif:exists ((select (1) where { ?uri rdf:type <http://zone-project.org/model/sources#RSS> } )))
+
+
+}
