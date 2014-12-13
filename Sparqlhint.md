@@ -38,3 +38,15 @@ FILTER (!bif:exists ((select (1) where { ?uri rdf:type <http://zone-project.org/
 
 
 }
+
+
+
+
+
+
+
+
+
+
+select (count(?news) as ?number) ?source {?news <http://purl.org/rss/1.0/source> ?source} GROUP BY ?source ORDER BY DESC(?number)
+
