@@ -59,3 +59,9 @@ Done. -- 13116448 msec.
 Change password for dba
 add user readorRead with select only
 Bien vérifier 2 FOIS que le select est activé!!!
+
+
+Puis ajouter la sécu pour /sparql et /sparql-auth
+Method: Basic
+Realm: SPARQL
+Authentication Function: DB.DBA.HP_AUTH_SPARQL_USER
