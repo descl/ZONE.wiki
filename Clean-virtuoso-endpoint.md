@@ -51,8 +51,11 @@ create procedure dump_nquads (in dir varchar := 'dumps', in start_from int := 1,
 
 
 dump_nquads ('/apps/backupProcedure6mars/datas', 1, 1000000000, 0);
-ld_dir ('/apps/backupProcedure13dec/datas/','*.nq.gz','http://localhost:8890/');
+ld_dir ('/apps/backupProcedure6mars/datas/','*.nq','http://localhost:8890/');
 SQL> rdf_loader_run();
 Done. -- 13116448 msec.
 
-ld_dir ('/apps/backupsReador/readorBackup13dec/datas/','*.nq.gz','http://localhost:8890/');
+
+Change password for dba
+add user readorRead with select only
+Bien vérifier 2 FOIS que le select est activé!!!
