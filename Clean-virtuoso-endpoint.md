@@ -65,3 +65,14 @@ Puis ajouter la sécu pour /sparql et /sparql-auth
 Method: Basic
 Realm: SPARQL
 Authentication Function: DB.DBA.HP_AUTH_SPARQL_USER
+
+
+Do not stop the load!!! never! or you will loose all the content...
+
+
+Get all loarding items count
+SELECT count(*) FROM DB.DBA.LOAD_LIST where ll_state=0;
+
+Get current loading items
+SELECT * FROM DB.DBA.LOAD_LIST where ll_state=1;
+
