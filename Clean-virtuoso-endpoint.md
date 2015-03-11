@@ -76,3 +76,4 @@ SELECT count(*) FROM DB.DBA.LOAD_LIST where ll_state=0;
 Get current loading items
 SELECT * FROM DB.DBA.LOAD_LIST where ll_state=1;
 
+dump_one_graph('http://zone-project.org/datas/sources/', '/apps/backupSources6Mars/datas', 1000000000); 
