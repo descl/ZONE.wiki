@@ -8,3 +8,5 @@ Welcome to ZONE-Project
 [[DeployOnReador]]
 
 [[SparqlHint]]
+
+[[UseSentry]]
