@@ -3,6 +3,6 @@ http://etutorials.org/Linux+systems/secure+linux-based+servers/Chapter+10.+Syste
 aptitude install swatch
 
 Fichier /root/.swatchrc
-watchfor /Exceeded maximum number of file descriptors in FD_SET/
+    watchfor /Exceeded maximum number of file descriptors in FD_SET/
         echo=red
         mail addresses=*moi*\@moi.org,subject=Alerte serveur db2
