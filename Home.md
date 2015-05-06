@@ -10,3 +10,5 @@ Welcome to ZONE-Project
 [[SparqlHint]]
 
 [[UseSentry]]
+
+[[UseVirtuoso]]
