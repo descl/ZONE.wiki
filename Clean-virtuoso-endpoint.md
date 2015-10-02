@@ -50,8 +50,8 @@ create procedure dump_nquads (in dir varchar := 'dumps', in start_from int := 1,
 
 
 
-dump_nquads ('/apps/backupProcedure6mars/datas', 1, 1000000000, 0);
-ld_dir ('/apps/backupProcedure6mars/datas/','*.nq','http://localhost:8890/');
+dump_nquads ('/apps/backup1oct/datas/', 1, 1000000000, 0);
+ld_dir ('/apps/backup1oct/datas/','*.nq','http://localhost:8890/');
 SQL> rdf_loader_run();
 Done. -- 13116448 msec.
 
